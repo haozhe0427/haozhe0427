@@ -1,5 +1,5 @@
 ## Hello there 👋, I'm Ding Hao Zhe
-I'm a Software Engineering student, focused on software development and building practical, real-world systems.
+I'm a Software Engineering student, study at Asia Pacific University (APU). I currently focused on software development and building practical, real-world systems.
 
 ## About Me 
 I'm currently studying Software Engineering and spend most of my time working on academic and personal projects that combine backend logic with database design. I'm actively preparing for a Software Engineering internship.
@@ -29,4 +29,5 @@ I'm currently studying Software Engineering and spend most of my time working on
 
 ## Connect With Me
 Gmail: [haozhe0427@gmail.com](mailto:haozhe0427@gmail.com)
+
 LinkedIn: [Ding Hao Zhe](https://www.linkedin.com/in/ding-hao-zhe-3b4222374/)
