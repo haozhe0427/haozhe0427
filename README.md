@@ -5,14 +5,16 @@ I'm a Software Engineering student 👨‍💻, study at Asia Pacific University
 I'm currently studying Software Engineering and spend most of my time working on academic and personal projects that combine backend logic with database design. I'm actively preparing for a Software Engineering internship.
 
 ## Projects 🚀
-🏨 **Hotel-Management-System (Python):** A system for managing hotel bookings and operations 
+🏨 **Hotel-Management-System (Python)**
 
-🍚 **CampusFoodCourtSelf_OrderKioskSystem (C++):** A self-order kiosk system for a campus food court 
+🏫 **Assessment-Feedback-System (Java)** 
 
-🏫 **Assessment-Feedback-System (Java):** A system for managing assessments and feedback
+🍚 **CampusFoodCourtSelf_OrderKioskSystem (C++)** 
 
-## Tools & Technologies :
-### Languages
+🧑‍🎓 **Student_Record-System (C++)**
+
+## Tools & Technologies 🛠️
+### Languages 
 <img width="50" height="50" alt="Python-logo-notext svg" src="https://github.com/user-attachments/assets/bb852e0f-47b6-443c-965d-b180f4cfc20e" />
 <img width="50" height="50" alt="Screenshot 2026-08-16 224835" src="https://github.com/user-attachments/assets/28cd0882-4018-49ec-a9b1-9986dc941b29" />
 <img width="50" height="50" alt="images (1)" src="https://github.com/user-attachments/assets/1ef17e8a-33cc-4644-869b-66d66ff585e8" />
@@ -27,7 +29,7 @@ I'm currently studying Software Engineering and spend most of my time working on
 <img width="50" height="50" alt="images" src="https://github.com/user-attachments/assets/73351001-ea0a-4651-ac5e-dae2993a2b98" />
 <img width="50" height="50" alt="images (7)" src="https://github.com/user-attachments/assets/a804e21d-5b22-4c60-83ec-62ffa78936a5" />
 
-## Connect With Me
+## Connect With Me 📞
 Gmail: [haozhe0427@gmail.com](mailto:haozhe0427@gmail.com)
 
 LinkedIn: [Ding Hao Zhe](https://www.linkedin.com/in/ding-hao-zhe-3b4222374/)
