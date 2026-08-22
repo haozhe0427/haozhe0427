@@ -1,8 +1,8 @@
 # 💫 About Me:
-Hello there 👋, I'm Ding Hao Zhe<br>I'm a Software Engineering student 👨‍💻, study at Asia Pacific University (APU). I currently focused on software development and building practical, real-world systems.<br><br>About Me 🪶<br>I'm currently studying Software Engineering and spend most of my time working on academic and personal projects that combine backend logic with database design. I'm actively preparing for a Software Engineering internship.
+Hello there 👋, I'm Ding Hao Zhe<br>I'm a Software Engineering student 👨‍💻, study at Asia Pacific University (APU). I currently focused on software development and building practical, real-world systems. I'm currently studying Software Engineering and spend most of my time working on academic and personal projects that combine backend logic with database design. I'm actively preparing for a Software Engineering internship.
 
 
-## 🌐 Socials:
+# 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ding-hao-zhe-3b4222374/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:haozhe0427@gmail.com) 
 
 # 💻 Tech Stack:
