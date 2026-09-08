@@ -1,9 +1,6 @@
 ## Hello there 👋, I'm Ding Hao Zhe
 I'm a Software Engineering student 👨‍💻, study at Asia Pacific University (APU). I currently focused on software development and building practical, real-world systems.
 
-## About Me 🪶
-I'm currently studying Software Engineering and spend most of my time working on academic and personal projects that combine backend logic with database design. I'm actively preparing for a Software Engineering internship.
-
 ## Projects 🚀
 🏨 **Hotel-Management-System (Python)** 
 
