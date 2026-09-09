@@ -1,17 +1,6 @@
 ## Hello there 👋, I'm Ding Hao Zhe
 I'm a Software Engineering student 👨‍💻, study at Asia Pacific University (APU). I currently focused on software development and building practical, real-world systems.
 
-## Projects 🚀
-🏨 **Hotel-Management-System (Python)** 
-
-🏫 **Assessment-Feedback-System (Java)** 
-
-🍚 **CampusFoodCourtSelf_OrderKioskSystem (C++)** 
-
-🧑‍🎓 **Student_Record-System (C++)**
-
-🏋️ **Inter-University-Recreation-Facilities-Management-System (C#.NET & Microsoft SQL Server)**
-
 ## Tools & Technologies 🛠️
 ### Languages 
 <img width="50" height="50" alt="Python-logo-notext svg" src="https://github.com/user-attachments/assets/bb852e0f-47b6-443c-965d-b180f4cfc20e" />
