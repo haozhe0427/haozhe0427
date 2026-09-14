@@ -24,9 +24,9 @@ LinkedIn: [Ding Hao Zhe](https://www.linkedin.com/in/ding-hao-zhe-3b4222374/)
 
 # 📊 GitHub Stats:
 <div align="center">
-  
-![](https://github-readme-stats.shion.dev/api?username=haozhe0427&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true)</br>
+
 ![](https://streak-stats.demolab.com/?user=haozhe0427&theme=blue-green&hide_border=false)</br>
+![](https://github-readme-stats.shion.dev/api?username=haozhe0427&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true)</br>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=haozhe0427&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 </div>
